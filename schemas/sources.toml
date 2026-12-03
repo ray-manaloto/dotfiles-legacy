@@ -48,7 +48,7 @@ file = "schemas/codex-config.json"
 version = "0.154.0"
 source = "https://learn.chatgpt.com/docs/config-schema.json"
 pin_source = "schemas/sources.toml (vendored; no mise [tools] pin)"
-sha256 = "16554f406092793c8188dab576fb321d8a2437c028005f4024a2b379a87f63d0"
+sha256 = "b5d68be38c5972990e70ebb72a049268d6815f00c2be00cc3f5a888aa794797c"
 
 [[schema]]
 tool = "claude-code"
